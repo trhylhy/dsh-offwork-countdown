@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Work / off-work countdown",
+    "description": "A clock button with a right-side HH:MM:SS badge beside Settings at the sidebar foot; hover for a persistent tooltip, click for a status card, configure 24-hour work start and off-work times (start must be earlier), show \"time until work\" before start, and get a celebration card with a 10-second chime chosen from five sounds.",
+    "detail": "README.md"
+  }
+}
